@@ -1,0 +1,9 @@
+dependencies:
+- name: mongodb
+  repository: https://charts.bitnami.com/bitnami
+  version: 16.5.45
+- name: elasticsearch
+  repository: https://charts.bitnami.com/bitnami
+  version: 22.0.13
+digest: sha256:943226053762a37642e2e4f70cf1039893023e4045156b6559b837bcfe38d800
+generated: "2025-10-02T11:13:06.801729+09:00"
